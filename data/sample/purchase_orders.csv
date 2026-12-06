@@ -1,0 +1,8 @@
+po_number,equipment_tag,description,vendor,category,rating,order_date,promised_delivery,vendor_confirmed,last_vendor_update,status
+PO-2201,TX-1,Pad mount transformer 2500kVA,Granite Grid Supply (fictional),transformer_pad,2500kVA,2026-03-02,2027-05-20,yes,2026-11-20,open
+PO-2202,GEN-1,Diesel generator 2000kW,Tallow Creek Power (fictional),generator_diesel,2000kW,2026-05-11,2027-04-12,no,2026-10-01,open
+PO-2203,UPS-1,UPS 1000kVA,Brightline Critical Power (fictional),ups,1000kVA,2026-07-01,2027-05-24,yes,2026-11-28,open
+PO-2204,CH-1,Air cooled chiller 500TR,Polar Ridge Mechanical (fictional),chiller,500TR,2026-06-15,2027-03-01,yes,2026-11-02,open
+PO-2205,BW-1,Busway 4000A,Copperline Distribution (fictional),busway,4000A,2026-09-01,2027-06-21,yes,2026-11-25,open
+PO-2206,SWGR-1,480V LV switchgear 4000A (planned award),To be awarded,switchgear_lv,4000A,2026-12-07,,no,,planned
+PO-2190,PDU-1,Power distribution units,Brightline Critical Power (fictional),pdu,,2026-02-01,2026-10-15,yes,2026-10-16,delivered

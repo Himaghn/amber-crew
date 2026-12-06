@@ -1,0 +1,13 @@
+{
+  "package": "Project Alpha, 480V low voltage switchgear package (SWGR-1)",
+  "note": "allowance = estimator's budget number used only when no bidder prices an item",
+  "items": [
+    {"id": "SG-01", "description": "480V switchgear lineup per spec section 26 23 00", "allowance": null},
+    {"id": "SG-02", "description": "Witnessed factory acceptance test (FAT)", "allowance": 15000},
+    {"id": "SG-03", "description": "Freight to jobsite, delivered, including offloading", "allowance": 22000},
+    {"id": "SG-04", "description": "Startup and commissioning support, 5 days on site", "allowance": 18000},
+    {"id": "SG-05", "description": "Recommended spare parts kit", "allowance": 9000},
+    {"id": "SG-06", "description": "Arc flash and short circuit coordination study", "allowance": 12000},
+    {"id": "SG-07", "description": "Owner staff training, 8 hours", "allowance": 4000}
+  ]
+}

@@ -1,0 +1,8 @@
+activity_id,activity,equipment_tag,start_date,total_float_days
+A1040,Set pad mount transformer TX-1,TX-1,2027-04-12,0
+A1050,Set chiller CH-1 on roof,CH-1,2027-03-15,20
+A1020,Set UPS-1 in electrical room,UPS-1,2027-06-14,10
+A1030,Set generator GEN-1 on pad,GEN-1,2027-06-07,5
+A1060,Install busway BW-1,BW-1,2027-07-12,15
+A1010,Set LV switchgear SWGR-1,SWGR-1,2027-09-06,20
+A1090,Energize SWGR-1,SWGR-1,2027-10-18,20

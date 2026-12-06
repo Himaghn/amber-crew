@@ -1,0 +1,36 @@
+SECTION 26 23 00
+LOW VOLTAGE SWITCHGEAR
+Project Alpha Data Center, Building 1
+
+PART 1 GENERAL
+
+1.6 WARRANTY
+  A. Manufacturer shall warrant the switchgear for a period of not less than 24 months from substantial completion.
+
+PART 2 PRODUCTS
+
+2.1 RATINGS
+  A. System voltage: 480Y/277V, 3 phase, 4 wire, 60 Hz.
+  B. Main bus continuous current rating: not less than 4000 A.
+  C. Short circuit withstand rating: not less than 65 kA symmetrical.
+
+2.2 CONSTRUCTION
+  A. Bus material: copper with silver plated joints. Aluminum bus is not acceptable.
+  B. Enclosure: NEMA 1, indoor, front and rear accessible.
+
+2.3 STANDARDS AND TESTING
+  A. Switchgear shall be listed to UL 1558.
+  B. Switchgear shall be arc resistant, tested to IEEE C37.20.7, accessibility Type 2B.
+
+2.4 CIRCUIT BREAKERS
+  A. Power circuit breakers shall be draw-out type, electrically operated.
+
+2.5 METERING
+  A. Each main and feeder breaker shall have a power meter communicating over Modbus TCP to the building management system.
+
+PART 3 EXECUTION
+
+3.1 SITE CONDITIONS
+  A. Equipment shall be rated for continuous operation at ambient temperatures up to 40 °C.
+
+END OF SECTION

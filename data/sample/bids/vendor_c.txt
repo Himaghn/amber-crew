@@ -1,0 +1,20 @@
+RIDGEBACK SWITCHGEAR CO.
+Budgetary and firm quote RSC-0912
+
+Project Alpha, SWGR-1, 480 volt switchgear
+
+Base bid: $596,000
+
+Base bid covers:
+  a) 480Y/277V, 3 phase 4 wire switchgear lineup, 4000 ampere main bus, to section 26 23 00
+  b) Field startup and commissioning support, 5 days
+  c) Arc flash hazard analysis and protective device coordination study
+
+Adders:
+  Witnessed factory acceptance test ............ add $14,000
+  Freight to jobsite with offloading ........... add $19,500
+  Spare parts kit (recommended list) ........... add $8,400
+
+Notes:
+  Quote valid 45 days. Payment 25% with order, 65% at shipment, 10% at energization.
+  Estimated shipment 40 weeks after release.

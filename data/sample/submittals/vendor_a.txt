@@ -1,0 +1,26 @@
+KESTREL POWER SYSTEMS
+PRODUCT DATA SUBMITTAL
+Project: Project Alpha, SWGR-1
+Product: KPS-LV4000 low voltage switchgear (fictional model for sample data)
+
+ELECTRICAL RATINGS
+  System: 480Y/277V, 3PH, 4W, 60 Hz
+  Main bus rating: 4000 A
+  Short circuit rating: 65 kA symmetrical at 480V
+
+CONSTRUCTION
+  Bus: copper, tin plated joints
+  Enclosure: NEMA 1 indoor, front and rear access
+  Breakers: draw-out power circuit breakers, electrically operated
+
+LISTINGS
+  UL 1558 listed
+
+METERING
+  Power meters on main and feeders, Modbus RTU over RS-485
+
+ENVIRONMENT
+  Rated ambient: 40 °C
+
+WARRANTY
+  18 months from date of shipment
