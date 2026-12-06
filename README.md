@@ -2,9 +2,9 @@
 
 Four procurement specialists that Amber can call, built for the Kaya AI Grand Challenge, Track 03 (Vertical Agents).
 
-Team: [team name]
-Division: [Student / Professional]
-Members: [name, college or company], [name, college or company], ...
+Team: diddygang
+Division: Students
+Members: Himaghn Gupta (IIT Bombay), Pranav Jaju (IIT Bombay), Siddhant Patankar (IIT Bombay)
 
 ## What it does
 
@@ -48,7 +48,7 @@ The model reads, code decides.
 Needs Python 3.10 or newer.
 
 ```bash
-git clone [your repo url]
+git clone https://github.com/Himaghn/amber-crew.git
 cd amber-crew
 python -m venv .venv
 source .venv/bin/activate        # Windows: .venv\Scripts\activate
